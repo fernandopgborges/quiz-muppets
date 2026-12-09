@@ -141,6 +141,8 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
 .cast figcaption { font-weight: 800; font-size: clamp(12px, 2.2vw, 15px); letter-spacing: .02em; }
 .spotfloor { height: 22px; width: min(560px, 90%); margin: 0 auto; background: radial-gradient(ellipse at center, rgba(255, 220, 150, .28), transparent 70%); }
 .intro .start { margin-top: 26px; }
+.btn[disabled] { opacity: .5; cursor: wait; transform: none; }
+.load-error { margin-top: 14px; font-weight: 700; color: #ffb4a8; }
 .intro .meta { margin-top: 22px; font-size: 13px; color: #b89a7e; line-height: 1.6; }
 .intro .meta b { color: #e8cfa8; }
 
@@ -179,8 +181,9 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
 /* --------------------------------------------------------------------------
    Perguntas
    -------------------------------------------------------------------------- */
-.card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
-.spacer { width: 70px; }
+.card-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-bottom: 16px; }
+.card-top .ghost { justify-self: start; }
+.qcount { text-align: center; }
 .ghost {
   border: 0; background: none; cursor: pointer; font-weight: 700; font-size: 14px; color: var(--ink-soft);
   padding: 6px 10px; border-radius: 8px; display: inline-flex; align-items: center; gap: 6px;
@@ -204,7 +207,7 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
   font-weight: 900; font-size: clamp(22px, 4.2vw, 30px); line-height: 1.15; letter-spacing: -.01em;
   margin-bottom: 22px; text-wrap: balance;
 }
-.answers { display: grid; gap: 12px; }
+.answers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .ans {
   --c: var(--red);
   display: flex; align-items: stretch; width: 100%; text-align: left; cursor: pointer;
@@ -222,9 +225,14 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
   background: var(--c); border-radius: 14px 0 0 14px; text-shadow: 0 2px 0 rgba(0, 0, 0, .25);
 }
 .ans .tag::after { content: ""; position: absolute; right: -1px; top: 7px; bottom: 7px; border-right: 3px dotted #fffdf7; }
-.ans .txt { padding: 14px 16px 14px 18px; font-weight: 600; font-size: clamp(15px, 2.5vw, 17px); line-height: 1.38; align-self: center; }
-.ans:hover { transform: translateY(-3px) rotate(-.5deg); box-shadow: 0 2px 0 #d9c49a, 0 14px 24px rgba(70, 35, 10, .18); }
-.ans:nth-child(even):hover { transform: translateY(-3px) rotate(.5deg); }
+.ans .txt { min-width: 0; overflow-wrap: anywhere; padding: 14px 16px 14px 18px; font-weight: 600; font-size: clamp(15px, 2.5vw, 17px); line-height: 1.38; align-self: center; }
+/* hover só em aparelhos com mouse: no toque ele fica "preso" depois de tocar */
+@media (hover: hover) {
+  .ans:hover { transform: translateY(-3px) rotate(-.5deg); box-shadow: 0 2px 0 #d9c49a, 0 14px 24px rgba(70, 35, 10, .18); }
+  .ans:nth-child(even):hover { transform: translateY(-3px) rotate(.5deg); }
+  .row:hover { transform: translateX(4px); box-shadow: 0 2px 0 #e2cfa6, 0 6px 14px rgba(70, 35, 10, .12); }
+}
+.ans:active { transform: scale(.98); }
 .ans.picked { background: #fff1bf; box-shadow: 0 0 0 3px var(--c), 0 14px 24px rgba(70, 35, 10, .2); transform: scale(1.02); }
 .answers.locked .ans:not(.picked) { opacity: .45; transform: none; }
 
@@ -311,7 +319,6 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
   width: 100%; border: 0; background: #fffdf7; border-radius: 12px; padding: 7px 12px 7px 7px; cursor: pointer; text-align: left;
   box-shadow: 0 2px 0 #e2cfa6; transition: transform .15s, box-shadow .15s; color: var(--ink);
 }
-.row:hover { transform: translateX(4px); box-shadow: 0 2px 0 #e2cfa6, 0 6px 14px rgba(70, 35, 10, .12); }
 .row.win { box-shadow: 0 0 0 3px var(--gold), 0 2px 0 #e2cfa6; }
 .row.sel { background: #fff1bf; }
 .row img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 2px solid var(--rc); }
@@ -380,18 +387,24 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
 
   /* Perguntas */
   .quiz-card { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 5.5cqw 5cqw; border-radius: 5cqw; }
-  .card-top { margin-bottom: 3cqw; }
-  .spacer { width: 0; }
+  .card-top { margin-bottom: 3cqw; gap: 2cqw; }
   .ghost { font-size: 3.6cqw; padding: 1.5cqw 2cqw; }
   .qcount { font-size: 3.3cqw; }
   .bulbs { gap: 1.2cqw; margin-bottom: 4.5cqw; flex-wrap: nowrap; }
   .bulb { width: 3cqw; }
-  .qwrap { flex: 1; display: flex; flex-direction: column; min-height: 0; overflow-y: auto; }
-  .question { font-size: 7cqw; margin-bottom: 4.5cqw; }
-  .answers { flex: 1; grid-auto-rows: 1fr; gap: 3cqw; }
+  .quiz-card { --k: 1; }
+  .qwrap { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  .question { font-size: calc(7cqw * var(--k)); margin-bottom: calc(4.5cqw * var(--k)); flex: none; }
+  /* margem negativa + padding: folga para o hover e a seleção sem mudar o layout */
+  .answers { flex: 1; min-height: 0; grid-auto-rows: 1fr; gap: calc(3cqw * var(--k)); padding: 1.6cqw 2cqw; margin: -1.6cqw -2cqw; }
   .ans { border-radius: 3.6cqw; }
   .ans .tag { flex-basis: 12cqw; font-size: 5.4cqw; border-radius: 3.6cqw 0 0 3.6cqw; }
-  .ans .txt { font-size: 4.1cqw; padding: 2.6cqw 3.6cqw 2.6cqw 4cqw; line-height: 1.32; }
+  .ans .txt { font-size: calc(4.1cqw * var(--k)); padding: calc(2.4cqw * var(--k)) 3.6cqw calc(2.4cqw * var(--k)) 4cqw; line-height: 1.3; }
+  .ans.picked { transform: scale(1.015); }
+  @media (hover: hover) {
+    .ans:hover, .ans:nth-child(even):hover { transform: translateY(-.8cqw); }
+    .row:hover { transform: translateX(1cqw); }
+  }
 
   /* Resultado em sequência de telas */
   .result { position: relative; }
@@ -411,7 +424,7 @@ body.closed .curtain-msg { opacity: 1; transition-delay: .55s; }
   .slide {
     flex: 0 0 100%; height: 100%; scroll-snap-align: start; scroll-snap-stop: always;
     display: flex; flex-direction: column; justify-content: center;
-    padding: 7cqw 1.5cqw 13cqw; overflow-y: auto;
+    padding: 7cqw 3.2cqw 13cqw; overflow-y: auto; overflow-x: hidden;
   }
 
   .story-nav { display: flex; justify-content: space-between; position: absolute; left: 1cqw; right: 1cqw; bottom: 1cqw; z-index: 5; pointer-events: none; }

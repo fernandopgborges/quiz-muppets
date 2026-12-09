@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Qual Muppet você é? — dados (membros, perfis e perguntas)
+   Qual Muppet você é? — membros e perfis (as perguntas estão em questions.json)
    ========================================================================== */
 
 /* Ordem de exibição dos membros e caminho das fotos (pasta img/) */
@@ -79,99 +79,11 @@ const PEOPLE = {
   }
 };
 
-/* p = quem leva 3 pontos, s = quem leva 1 ponto de bônus */
-const QUESTIONS = [
-  { q: "Sábado à noite, zero planos. O que rola?", a: [
-    { t: "Abro meu projeto pessoal \"só pra ajustar uma coisinha\" e quando vejo são 3 da manhã", p: "fernando", s: "guilherme" },
-    { t: "Começo a renderizar uma animação de 10 segundos. Ela leva 40 minutos.", p: "lorenzo", s: "fernando" },
-    { t: "Ataco o backlog. Hoje esse jogo vai ser zerado, nem que seja na marra.", p: "guilherme", s: "lorenzo" },
-    { t: "Me arrumo e saio. Volto com pelo menos três histórias inacreditáveis.", p: "gabriela", s: "giovana" }
-  ]},
-  { q: "Apareceu algo MUITO engraçado no grupo. Como você ri?", a: [
-    { t: "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK (sempre do mesmo tamanho, é uma assinatura)", p: "fernando", s: "gabriela" },
-    { t: "ksksksk… hihi", p: "lorenzo", s: "guilherme" },
-    { t: "Nem digito: mando a figurinha perfeita do meu acervo", p: "giovana", s: "lorenzo" },
-    { t: "KAKAKAKAKAKA MDS PDCRE 🙏", p: "gabriela", s: "giovana" }
-  ]},
-  { q: "Você dá de cara com uma notícia de título bombástico. E aí?", a: [
-    { t: "Mando no grupo na hora. Ler a matéria? Pra quê?", p: "lorenzo", s: "gabriela" },
-    { t: "Leio inteira e aponto o que tá errado, inclusive os acentos que faltam", p: "guilherme", s: "fernando" },
-    { t: "\"Bem meh. Isso nem é desconto de verdade, é só promoção pra quem não assina.\"", p: "fernando", s: "guilherme" },
-    { t: "👏🏻👏🏻👏🏻 que mundo maravilhoso", p: "giovana", s: "gabriela" }
-  ]},
-  { q: "Hora de combinar a viagem da galera. Você:", a: [
-    { t: "Fecho tudo: dia 18, na casa de fulano, sem desmarcar. Tá selado o destino.", p: "guilherme", s: "fernando" },
-    { t: "Ofereço minha casa, tem PS5, meus pais tão implorando. Só levem controle. POR FAVOR VENHAM.", p: "lorenzo", s: "gabriela" },
-    { t: "\"Resolvam aí e me marquem. Preguiça de organizar.\"", p: "giovana", s: "fernando" },
-    { t: "Topo! Mesmo que eu tenha que cruzar um oceano e chegar 24h depois.", p: "gabriela", s: "lorenzo" }
-  ]},
-  { q: "Qual dessas frases sai da sua boca sem você perceber?", a: [
-    { t: "\"Aura.\" \"Skill issue.\" \"Não ironicamente…\"", p: "fernando", s: "giovana" },
-    { t: "\"Mas assim… é q tipo… o bglh…\"", p: "lorenzo", s: "gabriela" },
-    { t: "\"Poisé. Literalmente. Honestamente.\"", p: "guilherme", s: "fernando" },
-    { t: "\"Como pode.\" \"Tentador…\" \"Vai tomar no c* 🖕🏼\"", p: "giovana", s: "gabriela" }
-  ]},
-  { q: "Sua relação com prazos é…", a: [
-    { t: "Ignoro por três semanas e faço tudo em uma hora no dia. Funciona (às vezes).", p: "lorenzo", s: "giovana" },
-    { t: "Começo cedo, mas o projeto vai crescendo, crescendo… agora tem até banco de dados", p: "fernando", s: "guilherme" },
-    { t: "Entrego tudo certinho, mas reclamando que tão me escravizando", p: "giovana", s: "lorenzo" },
-    { t: "Trabalho dobrado agora pra sobrar dinheiro pra aproveitar depois", p: "gabriela", s: "guilherme" }
-  ]},
-  { q: "Que tipo de jogo é a sua cara?", a: [
-    { t: "Indie em pixel art. De preferência um que EU mesmo estou fazendo.", p: "fernando", s: "lorenzo" },
-    { t: "Exclusivo da Nintendo, comprado na pré-venda", p: "guilherme", s: "fernando" },
-    { t: "Terror: Until Dawn, Layers of Fear, luz apagada e fone no máximo", p: "giovana", s: "lorenzo" },
-    { t: "Jogo? Gente, tem sol lá fora. Vão aproveitar!", p: "gabriela", s: "giovana" }
-  ]},
-  { q: "Um amigo tenta explicar uma ideia e ninguém entende nada. Você:", a: [
-    { t: "Calma… o amigo sou eu.", p: "lorenzo", s: "gabriela" },
-    { t: "\"Não sei o que tu quer dizer, honestamente.\"", p: "guilherme", s: "gabriela" },
-    { t: "\"Mano, o cara não sabe se expressar.\" E faço o que eu entendi mesmo assim.", p: "fernando", s: "guilherme" },
-    { t: "\"Vamos ver os crimes que ele já cometeu por não saber se expressar.\"", p: "giovana", s: "fernando" }
-  ]},
-  { q: "Cancelaram o rolê em cima da hora. Sua reação:", a: [
-    { t: "\"Vocês mataram meu verão. O verão está morto. Eu estou chorando.\"", p: "lorenzo", s: "giovana" },
-    { t: "\"Eu nunca vi ninguém complicar tanto uma coisa tão simples.\"", p: "guilherme", s: "giovana" },
-    { t: "\"Not my fault.\" (Spoiler: quem desmarcou fui eu.)", p: "fernando", s: "lorenzo" },
-    { t: "\"Ahh, tudo bem! Se mudar de ideia me chama 🙏\"", p: "gabriela", s: "guilherme" }
-  ]},
-  { q: "Seu estilo de mandar mensagem:", a: [
-    { t: "Áudio. Longo. Às vezes vários seguidos.", p: "giovana", s: "fernando" },
-    { t: "Quinze mensagens de três palavras… e umas cinco apagadas", p: "lorenzo", s: "gabriela" },
-    { t: "Frases completas, pontuação e acento no lugar certo", p: "guilherme", s: "giovana" },
-    { t: "Sumo por semanas e volto com \"Hey guys. Trago notícias.\"", p: "gabriela", s: "guilherme" }
-  ]},
-  { q: "Caiu R$ 200 na sua conta. Destino:", a: [
-    { t: "Pré-venda daquele jogo que nem saiu ainda. Zero arrependimentos.", p: "guilherme", s: "lorenzo" },
-    { t: "Vasculho todos os grupos de promo até achar o menor preço do Brasil", p: "fernando", s: "giovana" },
-    { t: "\"Gente, achem esse jogo por 200 reais pra mim.\"", p: "giovana", s: "fernando" },
-    { t: "Guardo. Cada real é um pedaço da próxima passagem.", p: "gabriela", s: "guilherme" }
-  ]},
-  { q: "Seu habitat natural:", a: [
-    { t: "Na frente da engine, com o GitHub aberto do lado", p: "fernando", s: "guilherme" },
-    { t: "Refém do Blender, esperando o render terminar", p: "lorenzo", s: "fernando" },
-    { t: "Na aba de vagas do LinkedIn, mandando currículo", p: "giovana", s: "gabriela" },
-    { t: "Atrás do balcão de um pub do outro lado do oceano", p: "gabriela", s: "lorenzo" }
-  ]},
-  { q: "Seu talento escondido é…", a: [
-    { t: "Achar erro de português em qualquer texto, em qualquer lugar", p: "guilherme", s: "giovana" },
-    { t: "Tocar guitarra (mas ainda não vou mostrar, não tá arrumado)", p: "lorenzo", s: "fernando" },
-    { t: "Fazer amizade com qualquer pessoa, em qualquer idioma", p: "gabriela", s: "giovana" },
-    { t: "Desenhar um sprite inteiro em pixel art \"no meu estilo\"", p: "fernando", s: "lorenzo" }
-  ]},
-  { q: "Qual é o seu papel no grupo?", a: [
-    { t: "O caos: mais mensagens que todo mundo, e metade eu nem lembro de ter mandado", p: "lorenzo", s: "gabriela" },
-    { t: "O crítico: \"achei bem bosta\", mas com argumentos", p: "guilherme", s: "fernando" },
-    { t: "A sincerona: falo o que todo mundo pensa e ninguém tem coragem de dizer", p: "giovana", s: "guilherme" },
-    { t: "A lenda: apareço pouco, mas quando apareço é evento", p: "gabriela", s: "giovana" }
-  ]},
-  { q: "Sexta-feira, 3 da manhã. Onde você está?", a: [
-    { t: "Caçando um bug que eu mesmo criei", p: "fernando", s: "lorenzo" },
-    { t: "Faltam duas horas pra zerar. Não vou dormir agora.", p: "guilherme", s: "lorenzo" },
-    { t: "Dormindo. Tenho entrevista amanhã cedo.", p: "giovana", s: "gabriela" },
-    { t: "Acordando pra trabalhar. Fuso horário é isso.", p: "gabriela", s: "guilherme" }
-  ]}
-];
+/* As perguntas ficam em questions.json. A cada partida são sorteadas
+   `perguntasPorPartida` delas, em ordem aleatória. */
+let BANK = [];        // todas as perguntas do JSON
+let QUESTIONS = [];   // perguntas sorteadas para a partida atual
+let PER_RUN = 15;
 
 /* ==========================================================================
    Lógica do quiz
@@ -179,6 +91,7 @@ const QUESTIONS = [
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const LETTERS = ["A", "B", "C", "D"];
+const SITE_URL = "https://fernandopgborges.github.io/quiz-muppets/";
 const mobile = window.matchMedia("(max-width: 600px)");
 
 let idx = 0;          // pergunta atual
@@ -204,6 +117,27 @@ function show(id) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+/* ---------- Carregamento das perguntas ---------- */
+async function loadQuestions() {
+  const btn = $("#startBtn");
+  btn.disabled = true;
+  try {
+    const res = await fetch("questions.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    BANK = data.perguntas.map(q => ({
+      q: q.pergunta,
+      a: q.respostas.map(r => ({ t: r.texto, p: r.principal, s: r.bonus }))
+    }));
+    PER_RUN = Math.min(data.perguntasPorPartida || BANK.length, BANK.length);
+    $("#qtotal").textContent = PER_RUN;
+    btn.disabled = false;
+  } catch (e) {
+    $("#loadError").hidden = false;
+    console.error("Não foi possível carregar questions.json", e);
+  }
+}
+
 /* ---------- Abertura ---------- */
 function renderCast() {
   $("#cast").innerHTML = ORDER.map(k => {
@@ -213,8 +147,10 @@ function renderCast() {
 }
 
 function start() {
+  if (!BANK.length) return;
   idx = 0;
   picks = [];
+  QUESTIONS = shuffle(BANK).slice(0, PER_RUN);   // novo sorteio a cada partida
   orders = QUESTIONS.map(q => shuffle(q.a.map((_, i) => i)));
   $("#bulbs").innerHTML = QUESTIONS.map(() => `<span class="bulb"></span>`).join("");
   show("quiz");
@@ -243,8 +179,23 @@ function renderQuestion(dir) {
   w.classList.remove("enter", "back");
   void w.offsetWidth;
   w.classList.add(dir);
-  w.scrollTop = 0;
+  fitQuestion();
   busy = false;
+}
+
+/* No celular a pergunta precisa caber inteira no quadro 9:16, sem rolagem.
+   Se as opções não couberem, reduz o texto aos poucos (variável --k do CSS). */
+function fitQuestion() {
+  const card = $(".quiz-card");
+  card.style.setProperty("--k", 1);
+  if (!mobile.matches) return;
+  const box = $("#answers");
+  const overflows = () => box.scrollHeight - box.clientHeight > 1 ||
+    $$("#answers .txt").some(t => t.scrollHeight > t.parentElement.clientHeight + 1);
+  for (let k = 1; overflows() && k > 0.62; ) {
+    k = +(k - 0.04).toFixed(2);
+    card.style.setProperty("--k", k);
+  }
 }
 
 function choose(ai, el) {
@@ -268,21 +219,33 @@ function goBack() {
 
 /* ---------- Pontuação ----------
    Cada resposta dá 3 pontos para a pessoa principal (p) e 1 ponto de bônus
-   para a secundária (s). Todos aparecem 12 vezes como principal e 12 como
-   bônus, então ninguém é favorecido. */
+   para a secundária (s). Como as perguntas são sorteadas, cada membro pode
+   ter mais ou menos chances numa partida; por isso a pontuação de cada um é
+   dividida pelo máximo que ele poderia fazer nas perguntas sorteadas. */
+function maxPossible() {
+  const mx = Object.fromEntries(ORDER.map(k => [k, 0]));
+  QUESTIONS.forEach(q => {
+    ORDER.forEach(k => {
+      mx[k] += Math.max(...q.a.map(a => (a.p === k ? 3 : 0) + (a.s === k ? 1 : 0)));
+    });
+  });
+  return mx;
+}
+
 function computeScores() {
-  const sc = Object.fromEntries(ORDER.map(k => [k, 0]));
+  const raw = Object.fromEntries(ORDER.map(k => [k, 0]));
   picks.forEach((ai, qi) => {
     const a = QUESTIONS[qi].a[ai];
-    sc[a.p] += 3;
-    if (a.s) sc[a.s] += 1;
+    raw[a.p] += 3;
+    if (a.s) raw[a.s] += 1;
   });
-  return sc;
+  const mx = maxPossible();
+  return Object.fromEntries(ORDER.map(k => [k, mx[k] ? raw[k] / mx[k] : 0]));
 }
 
 function pickWinner(sc) {
   const max = Math.max(...Object.values(sc));
-  const tied = ORDER.filter(k => sc[k] === max);
+  const tied = ORDER.filter(k => Math.abs(sc[k] - max) < 1e-9);
   if (tied.length > 1) {
     // desempate: quem foi a resposta principal escolhida mais recentemente
     for (let qi = picks.length - 1; qi >= 0; qi--) {
@@ -454,10 +417,7 @@ function toast(msg) {
 async function share() {
   const p = PEOPLE[myWinner];
   const P = pct(myScores);
-  const others = ORDER.filter(k => k !== myWinner)
-    .sort((a, b) => P[b] - P[a])
-    .map(k => `${PEOPLE[k].name} ${P[k]}%`).join(" · ");
-  const text = `🎭 Fiz o quiz "Qual Muppet você é?" e deu: ${p.name.toUpperCase()}, ${p.title} ${p.emoji} (${P[myWinner]}%)\nResto do elenco: ${others}\nFaz aí também: ${location.href.split("#")[0]}`;
+  const text = `🎭 Fiz o quiz "Qual Muppet você é?" e deu: ${p.name.toUpperCase()}, ${p.title} ${p.emoji} (${P[myWinner]}%)\n\nDescubra qual Muppet você é: ${SITE_URL}`;
   try {
     if (navigator.share) { await navigator.share({ title: "Qual Muppet você é?", text }); return; }
   } catch (e) {
@@ -486,7 +446,10 @@ $("#mineBtn").addEventListener("click", () => { renderResult(myWinner, true); an
 $("#prevSlide").addEventListener("click", () => goSlide(slide - 1));
 $("#nextSlide").addEventListener("click", () => goSlide(slide + 1));
 $$("[data-go]").forEach(b => b.addEventListener("click", () => goSlide(+b.dataset.go)));
-window.addEventListener("resize", () => { if ($("#result").classList.contains("active")) goSlide(slide, true); });
+window.addEventListener("resize", () => {
+  if ($("#quiz").classList.contains("active")) fitQuestion();
+  if ($("#result").classList.contains("active")) goSlide(slide, true);
+});
 
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -507,4 +470,8 @@ document.addEventListener("keydown", e => {
   }
 });
 
+// as fontes do Google chegam depois: reajusta a pergunta quando carregarem
+if (document.fonts) document.fonts.ready.then(() => { if ($("#quiz").classList.contains("active")) fitQuestion(); });
+
 renderCast();
+loadQuestions();

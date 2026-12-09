@@ -1,0 +1,755 @@
+{
+  "perguntasPorPartida": 15,
+  "perguntas": [
+    {
+      "pergunta": "Sábado à noite, zero planos. O que rola?",
+      "respostas": [
+        {
+          "texto": "Abro meu projeto pessoal \"só pra ajustar uma coisinha\" e quando vejo são 3 da manhã",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Começo a renderizar uma animação de 10 segundos. Ela leva 40 minutos.",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Ataco o backlog. Hoje esse jogo vai ser zerado, nem que seja na marra.",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Me arrumo e saio. Volto com pelo menos três histórias inacreditáveis.",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Apareceu algo MUITO engraçado no grupo. Como você ri?",
+      "respostas": [
+        {
+          "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK (sempre do mesmo tamanho, é uma assinatura)",
+          "principal": "fernando",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "ksksksk… hihi",
+          "principal": "lorenzo",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Nem digito: mando a figurinha perfeita do meu acervo",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "KAKAKAKAKAKA MDS PDCRE 🙏",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Você dá de cara com uma notícia de título bombástico. E aí?",
+      "respostas": [
+        {
+          "texto": "Mando no grupo na hora. Ler a matéria? Pra quê?",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Leio inteira e aponto o que tá errado, inclusive os acentos que faltam",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "\"Bem meh. Isso nem é desconto de verdade, é só promoção pra quem não assina.\"",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "👏🏻👏🏻👏🏻 que mundo maravilhoso",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        }
+      ]
+    },
+    {
+      "pergunta": "Hora de combinar a viagem da galera. Você:",
+      "respostas": [
+        {
+          "texto": "Fecho tudo: dia 18, na casa de fulano, sem desmarcar. Tá selado o destino.",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Ofereço minha casa, tem PS5, meus pais tão implorando. Só levem controle. POR FAVOR VENHAM.",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Resolvam aí e me marquem. Preguiça de organizar.\"",
+          "principal": "giovana",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Topo! Mesmo que eu tenha que cruzar um oceano e chegar 24h depois.",
+          "principal": "gabriela",
+          "bonus": "lorenzo"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual dessas frases sai da sua boca sem você perceber?",
+      "respostas": [
+        {
+          "texto": "\"Aura.\" \"Skill issue.\" \"Não ironicamente…\"",
+          "principal": "fernando",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "\"Mas assim… é q tipo… o bglh…\"",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Poisé. Literalmente. Honestamente.\"",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "\"Como pode.\" \"Tentador…\" \"Vai tomar no c* 🖕🏼\"",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        }
+      ]
+    },
+    {
+      "pergunta": "Sua relação com prazos é…",
+      "respostas": [
+        {
+          "texto": "Ignoro por três semanas e faço tudo em uma hora no dia. Funciona (às vezes).",
+          "principal": "lorenzo",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Começo cedo, mas o projeto vai crescendo, crescendo… agora tem até banco de dados",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Entrego tudo certinho, mas reclamando que tão me escravizando",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Trabalho dobrado agora pra sobrar dinheiro pra aproveitar depois",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Que tipo de jogo é a sua cara?",
+      "respostas": [
+        {
+          "texto": "Indie em pixel art. De preferência um que EU mesmo estou fazendo.",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Exclusivo da Nintendo, comprado na pré-venda",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Terror: Until Dawn, Layers of Fear, luz apagada e fone no máximo",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Jogo? Gente, tem sol lá fora. Vão aproveitar!",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Um amigo tenta explicar uma ideia e ninguém entende nada. Você:",
+      "respostas": [
+        {
+          "texto": "Calma… o amigo sou eu.",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Não sei o que tu quer dizer, honestamente.\"",
+          "principal": "guilherme",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Mano, o cara não sabe se expressar.\" E faço o que eu entendi mesmo assim.",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "\"Vamos ver os crimes que ele já cometeu por não saber se expressar.\"",
+          "principal": "giovana",
+          "bonus": "fernando"
+        }
+      ]
+    },
+    {
+      "pergunta": "Cancelaram o rolê em cima da hora. Sua reação:",
+      "respostas": [
+        {
+          "texto": "\"Vocês mataram meu verão. O verão está morto. Eu estou chorando.\"",
+          "principal": "lorenzo",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "\"Eu nunca vi ninguém complicar tanto uma coisa tão simples.\"",
+          "principal": "guilherme",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "\"Not my fault.\" (Spoiler: quem desmarcou fui eu.)",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "\"Ahh, tudo bem! Se mudar de ideia me chama 🙏\"",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Seu estilo de mandar mensagem:",
+      "respostas": [
+        {
+          "texto": "Áudio. Longo. Às vezes vários seguidos.",
+          "principal": "giovana",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Quinze mensagens de três palavras… e umas cinco apagadas",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Frases completas, pontuação e acento no lugar certo",
+          "principal": "guilherme",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Sumo por semanas e volto com \"Hey guys. Trago notícias.\"",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Caiu R$ 200 na sua conta. Destino:",
+      "respostas": [
+        {
+          "texto": "Pré-venda daquele jogo que nem saiu ainda. Zero arrependimentos.",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Vasculho todos os grupos de promo até achar o menor preço do Brasil",
+          "principal": "fernando",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "\"Gente, achem esse jogo por 200 reais pra mim.\"",
+          "principal": "giovana",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Guardo. Cada real é um pedaço da próxima passagem.",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Seu habitat natural:",
+      "respostas": [
+        {
+          "texto": "Na frente da engine, com o GitHub aberto do lado",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Refém do Blender, esperando o render terminar",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Na aba de vagas do LinkedIn, mandando currículo",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Atrás do balcão de um pub do outro lado do oceano",
+          "principal": "gabriela",
+          "bonus": "lorenzo"
+        }
+      ]
+    },
+    {
+      "pergunta": "Seu talento escondido é…",
+      "respostas": [
+        {
+          "texto": "Achar erro de português em qualquer texto, em qualquer lugar",
+          "principal": "guilherme",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Tocar guitarra (mas ainda não vou mostrar, não tá arrumado)",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Fazer amizade com qualquer pessoa, em qualquer idioma",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Desenhar um sprite inteiro em pixel art \"no meu estilo\"",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual é o seu papel no grupo?",
+      "respostas": [
+        {
+          "texto": "O caos: mais mensagens que todo mundo, e metade eu nem lembro de ter mandado",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "O crítico: \"achei bem bosta\", mas com argumentos",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "A sincerona: falo o que todo mundo pensa e ninguém tem coragem de dizer",
+          "principal": "giovana",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "A lenda: apareço pouco, mas quando apareço é evento",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Sexta-feira, 3 da manhã. Onde você está?",
+      "respostas": [
+        {
+          "texto": "Caçando um bug que eu mesmo criei",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Faltam duas horas pra zerar. Não vou dormir agora.",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Dormindo. Tenho entrevista amanhã cedo.",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Acordando pra trabalhar. Fuso horário é isso.",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Seu aniversário chegou. Como vai ser a comemoração?",
+      "respostas": [
+        {
+          "texto": "Uno, sinuca e a galera toda reunida. Simples e perfeito.",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Festa até depois da meia-noite, e quem chegar atrasado ainda pega a melhor parte",
+          "principal": "gabriela",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Rodízio de pizza e sushi por 89 reais. Como até passar mal.",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Peço de presente aquele jogo que tá em promoção (já mandei o link no grupo)",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Bateu a fome às 23h. O que você faz?",
+      "respostas": [
+        {
+          "texto": "McFlurry de 10 reais no McDonald's de Viamão",
+          "principal": "lorenzo",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Sushi. Muito sushi. Tipo 120 peças.",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Hambúrguer artesanal, e já mando a foto no grupo",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "\"Por que não racha todo mundo e faz cachorro-quente?\"",
+          "principal": "giovana",
+          "bonus": "fernando"
+        }
+      ]
+    },
+    {
+      "pergunta": "No cinema, você é a pessoa que…",
+      "respostas": [
+        {
+          "texto": "Zoa o filme do começo ao fim (sussurrando, mais ou menos)",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Sai da sala com uma análise de 10 minutos sobre roteiro e fotografia",
+          "principal": "guilherme",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Chora que nem criança no final, mesmo jurando que não ia chorar",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Organiza a sessão e convida metade da cidade",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual seria o seu pet dos sonhos?",
+      "respostas": [
+        {
+          "texto": "Um shih tzu com poderes de super-herói",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Um cachorro que vive ganhando coisa de graça",
+          "principal": "lorenzo",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Um gato: independente, calmo e julgando todo mundo em silêncio",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Qualquer um que eu adote no meio de uma viagem",
+          "principal": "gabriela",
+          "bonus": "fernando"
+        }
+      ]
+    },
+    {
+      "pergunta": "Hora de cortar o cabelo. Como é?",
+      "respostas": [
+        {
+          "texto": "Marco pelo site na barbearia de sempre e peço \"o de sempre\"",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Corte radical. Cada foto minha tem um cabelo diferente.",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "O barbeiro me deu bolo duas vezes seguidas. KKKKKKKK",
+          "principal": "fernando",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Corto em outro país, com alguém que nem fala a minha língua",
+          "principal": "gabriela",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Alguém pergunta no grupo algo que dava pra pesquisar no Google. Você:",
+      "respostas": [
+        {
+          "texto": "Pergunto pra IA do próprio WhatsApp e mando o print da resposta",
+          "principal": "fernando",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Explico com fonte, contexto e um \"na verdade não é bem assim\"",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "\"Tem no Google, amor.\"",
+          "principal": "giovana",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Respondo com um áudio de dois minutos, rindo no meio",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual é a sua relação com inteligência artificial?",
+      "respostas": [
+        {
+          "texto": "Uso pra tudo: legenda, storyboard e trabalho de última hora",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Como que tu faz um storyboard de IA? Isso nem faz sentido.\"",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Ótima pra código… até eu pedir uma correção e ela me mandar uma imagem",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Tive que fazer uma música de IA pra um trabalho. Não desejo pro meu pior inimigo.",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        }
+      ]
+    },
+    {
+      "pergunta": "Um grande anúncio de games está passando ao vivo. Você:",
+      "respostas": [
+        {
+          "texto": "Narro tudo no grupo em tempo real: \"revelaram uns 310 ports\"",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "\"Slop esse direct.\" Mas assisti até o último segundo.",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Pergunto \"hoje tem Nintendo Direct?\" quando já acabou",
+          "principal": "lorenzo",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Tô trabalhando. Depois alguém me resume.",
+          "principal": "gabriela",
+          "bonus": "fernando"
+        }
+      ]
+    },
+    {
+      "pergunta": "O grupo está planejando Capão parte 3. Qual é o seu papel?",
+      "respostas": [
+        {
+          "texto": "Levo o notebook pra praia e aceito que vamos andar a pé como sempre",
+          "principal": "lorenzo",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Calculo quanto dá pra cada um, ida e volta, com e sem Uber",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "A casa é minha, então o \"guys, cancela essa semana\" também é",
+          "principal": "giovana",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Tento encaixar Capão nas minhas férias vindo do outro lado do mundo",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual desses elogios te deixaria mais feliz?",
+      "respostas": [
+        {
+          "texto": "\"Teu jogo ficou com cara de jogo de verdade.\"",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "\"Tu tava certo, honestamente.\"",
+          "principal": "guilherme",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "\"Teu currículo ficou foda, te chamaram pra entrevista.\"",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Sem ti a festa não teria graça nenhuma.\"",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    },
+    {
+      "pergunta": "Chegou um áudio de 4 minutos. O que você faz?",
+      "respostas": [
+        {
+          "texto": "Ouço em 2x enquanto faço outra coisa",
+          "principal": "fernando",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Respondo com outro áudio, de 5 minutos",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Escuto 30 segundos, esqueço o resto e respondo \"pera q vi agr\"",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Ouço tudo rindo sozinha no ônibus",
+          "principal": "gabriela",
+          "bonus": "lorenzo"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual é o seu estilo de presente?",
+      "respostas": [
+        {
+          "texto": "Faço algo com as minhas próprias mãos: um jogo, um sprite, uma página",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Uma animação ou música que eu mesmo produzi (quando ficar pronta)",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Pesquiso por semanas e compro exatamente o que a pessoa queria",
+          "principal": "guilherme",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "Algo bonito e cheio de significado, embrulhado com capricho",
+          "principal": "giovana",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Alguém faz uma piada sem graça nenhuma. Sua reação:",
+      "respostas": [
+        {
+          "texto": "\"Caralho, tu só fala merda.\"",
+          "principal": "giovana",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Rio mesmo assim: KAKAKAKAKA",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        },
+        {
+          "texto": "\"kddjdj\" por educação",
+          "principal": "guilherme",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "Respondo com uma piada ainda pior, de preferência um poema sem sentido",
+          "principal": "lorenzo",
+          "bonus": "guilherme"
+        }
+      ]
+    },
+    {
+      "pergunta": "Como você se despede do grupo à noite?",
+      "respostas": [
+        {
+          "texto": "\"Boa noite, vou dormir também\" (e continuo no celular por mais uma hora)",
+          "principal": "fernando",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Não me despeço. Só paro de responder.",
+          "principal": "guilherme",
+          "bonus": "lorenzo"
+        },
+        {
+          "texto": "Mando uma figurinha de \"fui\" e sumo",
+          "principal": "giovana",
+          "bonus": "gabriela"
+        },
+        {
+          "texto": "\"Preciso dormir pra entrar cedo, amanhã respondo 🙏\"",
+          "principal": "gabriela",
+          "bonus": "fernando"
+        }
+      ]
+    },
+    {
+      "pergunta": "Qual conquista mais combina com você?",
+      "respostas": [
+        {
+          "texto": "Publicar o meu próprio jogo",
+          "principal": "fernando",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Terminar um render sem o computador travar",
+          "principal": "lorenzo",
+          "bonus": "fernando"
+        },
+        {
+          "texto": "Conseguir o estágio dos sonhos",
+          "principal": "giovana",
+          "bonus": "guilherme"
+        },
+        {
+          "texto": "Morar fora e me virar sozinha",
+          "principal": "gabriela",
+          "bonus": "giovana"
+        }
+      ]
+    }
+  ]
+}

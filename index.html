@@ -30,10 +30,11 @@
       <div class="marquee"><h1>OS MUPPETS</h1></div>
       <div class="kicker">APRESENTAM</div>
       <h2>Qual <em>Muppet</em><br>você é?</h2>
-      <p class="lead">15 perguntas. 5 Muppets. Um resultado que ninguém vai poder contestar <span class="soft">(vão contestar)</span>.</p>
+      <p class="lead"><span id="qtotal">15</span> perguntas. 5 Muppets. Um resultado que ninguém vai poder contestar <span class="soft">(vão contestar)</span>.</p>
       <div class="cast" id="cast"></div>
       <div class="spotfloor"></div>
       <button class="btn start" id="startBtn">ABRIR AS CORTINAS <span aria-hidden="true">▸</span></button>
+      <p class="load-error" id="loadError" hidden>Não deu pra carregar as perguntas. Abra o quiz pelo site ou por um servidor local.</p>
       <p class="meta">Baseado em <b>mais de 58 mil mensagens</b> do grupo, de dez/2025 a dez/2026.<br>Nenhum Muppet foi ferido na produção deste quiz. O Lorenzo foi levemente zoado.</p>
     </section>
 
@@ -43,7 +44,7 @@
         <div class="card-top">
           <button class="ghost" id="backBtn" aria-label="Voltar para a pergunta anterior">← voltar</button>
           <span class="qcount" id="qcount">PERGUNTA 01 / 15</span>
-          <span class="spacer" aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
         </div>
         <div class="bulbs" id="bulbs" aria-hidden="true"></div>
         <div class="qwrap" id="qwrap">
